@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Venda</title>
+    <link rel="stylesheet" th:href="@{/bootstrap/bootstrapCSS/bootstrap.css}">
+    <link rel="stylesheet" th:href="@{/CSS/CSSUniversal.css}">
+</head>
+
+<body>
+    <header>
+        <h1 class="text-center">Atualizar venda</h1>
+    </header>
+
+    <form id="form" th:attr="data-caixa-id=${id}">
+        <div class="container">
+
+            <div class="mb-3">
+                <label for="cliente" class="form-label">Cliente</label>
+                <select class="form-control" id="cliente" name="cliente">
+                    <option value="">Selecione um cliente</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label for="produto" class="form-label">Produto</label>
+                <select class="form-control" id="produto" name="produto">
+                    <option value="">Selecione um produto</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label for="formaPagamento" class="form-label">Forma de pagamento</label>
+                <select class="form-control" id="formaPagamento" name="formaPagamento">
+                    <option value="">Selecione uma forma de pagamento</option>
+                    <option value="Dinheiro">Dinheiro</option>
+                    <option value="Pix">Pix</option>
+                    <option value="Cartão de crédito">Cartão de crédito</option>
+                    <option value="Cartão de débito">Cartão de débito</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label for="quantidadeVendida" class="form-label">Quantidade vendida</label>
+                <input type="number" class="form-control" id="quantidadeVendida"
+                       name="quantidadeVendida" min="0">
+            </div>
+
+            <button type="submit" class="btn btn-primary">Atualizar</button>
+        </div>
+    </form>
+
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+    <script th:src="@{/JS/EditarCaixaJS.js}"></script>
+</body>
+
+</html>

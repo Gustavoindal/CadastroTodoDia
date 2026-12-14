@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Usuário</title>
+    <link rel="stylesheet" th:href="@{/bootstrap/bootstrapCSS/bootstrap.css}">
+    <link rel="stylesheet" th:href="@{/CSS/CSSUniversal.css}">
+</head>
+
+<body>
+    <header>
+        <h1 class="text-center">Atualizar usuário</h1>
+    </header>
+
+    <form id="form" th:attr="data-usuario-id=${id}">
+        <div class="container">
+
+            <div class="mb-3">
+                <label for="login" class="form-label">Login</label>
+                <input type="text" class="form-control" id="login" name="login">
+            </div>
+
+            <div class="mb-3">
+                <label for="senha" class="form-label">Nova senha</label>
+                <input type="password" class="form-control" id="senha" name="senha">
+            </div>
+
+            <div class="mb-3">
+                <label for="perfil" class="form-label">Perfil</label>
+                <select class="form-control" id="perfil" name="perfil">
+                    <option value="">Selecione um perfil</option>
+                    <option value="Administrador">Administrador</option>
+                    <option value="Funcionário">Funcionário</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Atualizar</button>
+        </div>
+    </form>
+
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+    <script th:src="@{/JS/EditarUsuarioJS.js}"></script>
+</body>
+
+</html>

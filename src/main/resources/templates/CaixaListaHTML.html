@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Vendas</title>
+    <link rel="stylesheet" th:href="@{/bootstrap/bootstrapCSS/bootstrap.css}">
+    <link rel="stylesheet" th:href="@{/CSS/CSSUniversal.css}">
+</head>
+
+<body>
+    <header class="container mt-4 mb-3">
+        <h1 class="text-center">Lista de Vendas</h1>
+    </header>
+
+    <main class="container">
+
+        <div class="table-responsive mb-4">
+            <table class="table table-striped table-hover table-bordered table-sm">
+                <thead>
+                    <tr>
+                        <th scope="col">ID</th>
+                        <th scope="col">Cliente</th>
+                        <th scope="col">Produto</th>
+                        <th scope="col">Forma de pagamento</th>
+                        <th scope="col">Quantidade vendida</th>
+                        <th scope="col">Ação</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tabelaCorpo">
+                </tbody>
+            </table>
+        </div>
+
+        <form id="form" class="mb-4">
+            <div class="row g-2 align-items-end">
+                <div class="col-md-4">
+                    <label for="ID" class="form-label">Buscar por ID</label>
+                    <input type="number" class="form-control" id="ID" name="ID">
+                </div>
+
+                <div class="col-auto">
+                    <button type="submit" class="btn btn-primary">Buscar</button>
+                    <button type="button" class="btn btn-secondary" id="limpar">Limpar</button>
+                </div>
+            </div>
+        </form>
+
+    </main>
+
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+    <script th:src="@{/JS/CaixaLista.js}"></script>
+</body>
+
+</html>

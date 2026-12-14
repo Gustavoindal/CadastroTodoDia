@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Produtos</title>
+    <link rel="stylesheet" th:href="@{/bootstrap/bootstrapCSS/bootstrap.css}">
+    <link rel="stylesheet" th:href="@{/CSS/CSSUniversal.css}">
+</head>
+
+<body>
+    <header>
+        <h1 class="text-center">Cadastrar produtos</h1>
+    </header>
+
+    <form id="form">
+        <div class="container">
+
+            <div class="mb-3">
+                <label for="nome" class="form-label">Nome</label>
+                <input type="text" class="form-control" id="nome" name="nome">
+            </div>
+
+            <div class="mb-3">
+                <label for="tipo" class="form-label">Tipo</label>
+                <input type="text" class="form-control" id="tipo" name="tipo">
+            </div>
+
+            <div class="mb-3">
+                <label for="estoque" class="form-label">Estoque</label>
+                <input type="number" class="form-control" id="estoque" name="estoque" min="0">
+            </div>
+
+            <div class="mb-3">
+                <label for="precoCusto" class="form-label">Preço de custo</label>
+                <input type="number" step="0.01" class="form-control" id="precoCusto" name="precoCusto" min="0">
+            </div>
+
+            <div class="mb-3">
+                <label for="valorUnitario" class="form-label">Valor unitário</label>
+                <input type="number" step="0.01" class="form-control" id="valorUnitario" name="valorUnitario" min="0">
+            </div>
+
+            <div class="mb-3">
+                <label for="margemLucro" class="form-label">Margem de lucro (%)</label>
+                <input type="number" step="0.01" class="form-control" id="margemLucro" name="margemLucro" min="0" max="100">
+            </div>
+
+            <div class="mb-3">
+                <label for="fornecedor" class="form-label">Fornecedor</label>
+                <select class="form-control" id="fornecedor" name="fornecedor">
+                    <option value="">Selecione um fornecedor</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Cadastrar</button>
+        </div>
+    </form>
+
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+    <script th:src="@{/JS/ProdutosJS.js}"></script>
+</body>
+
+</html>

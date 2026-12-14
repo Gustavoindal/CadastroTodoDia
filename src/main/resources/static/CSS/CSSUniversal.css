@@ -1,0 +1,17 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+header {
+    background-color:#0d6efd;
+    margin-bottom: 50px;
+    width: auto;
+    height:75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header h1 {
+    color: white;
+    font-size: 2rem;
+}

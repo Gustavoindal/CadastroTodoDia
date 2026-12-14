@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EditarClientes</title>
+    <link rel="stylesheet" th:href="@{/bootstrap/bootstrapCSS/bootstrap.css}">
+    <link rel="stylesheet" th:href="@{/CSS/CSSUniversal.css}">
+</head>
+<body>
+
+        <form id="form" th:attr="data-cliente-id=${id}">
+        <div class="container">
+            
+            <div class="mb-3"> <!--não implementei ID pois no projeto é auto_increment -->
+                <label for="nome" class="form-label">Nome</label>
+                <input type="text" class="form-control" id="nome" name="nome">
+            </div>
+            <div class="mb-3">
+                <label for="endereco" class="form-label">Endereço</label>
+                <input type="text" class="form-control" id="endereco" name="endereco">
+            </div>
+            <div class="mb-3">
+                <label for="telefone" class="form-label">Telefone</label>
+                <input type="text" class="form-control" id="telefone" name="telefone">
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" name="email">
+            </div>
+            <div class="mb-3">
+                <label for="cpf" class="form-label">CPF</label>
+                <input type="text" class="form-control" id="cpf" name="cpf">
+            </div>
+            <button type="submit" class="btn btn-primary">Cadastrar</button>
+    </form>
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+    <script th:src="@{/js/EditarClientes.js}"></script>
+</body>
+</html>
